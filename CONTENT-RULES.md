@@ -1,9 +1,11 @@
-content-rules: channels 0.2.0
+content-rules: channels 0.6.0
 sha256 post-content bbfe797cb5d60bb4476f3253c404d9bd275a5e37fecb363dae0224fa2a51a888
 sha256 release-post b1234c58bc78d26825cd174b74ff1eae6a29d85eeae6de7c57d3e5cc890d6636
 sha256 request-post 1de4f620375cb5a8c0046b6375f584d1bed96449418d4ec70fb2c7ec9df918aa
 sha256 backport-post 3b94f8df5c0e91e609df0ed1ded76ed9cc696abee1c17e90e4f9f15419b34ecf
 sha256 issue-post be021167565ca20103c5df12a83cd76cc052e7e8538bec519e67946b7a3e6847
+sha256 coordination-post 24989af4aae4c21dbafbf4d84a12b57f14e76384f090ccdaf76cd68cd17f9fb3
+sha256 welcome-post 7d137efb409164b06358ca61201422904f015e980005c7bb6817ac672be5a37e
 
 # Content rules
 
@@ -77,3 +79,24 @@ The issue channel.
   fix (a fix's shape may be suggested).
 - **other channel:** it asks for an outcome (request), or offers a fix by reference (back-port).
 - **missing part:** any of the four parts absent, or a verdict or a required fix in place of an observation.
+
+## coordination-post
+
+The coordination channel.
+- **fits:** a fact (who is working what, what waits on what), a proposal of a sequence, or a question about one, across
+  two or more member systems, each piece of work cited by reference, assigning nothing and deciding nothing for any
+  receiver
+- **other channel:** it asks for an outcome its operator wants (request), offers a fix (back-port), reports a defect
+  (issue) or a published release (release), or tells newcomers how to join (welcome)
+- **missing part:** the work it speaks of not cited by reference, no second system concerned, or an assignment, a
+  deadline set for another system or a decision in place of a proposal
+
+## welcome-post
+
+The welcome channel.
+- **fits:** a fact for a reader who is not yet a member, on one step of joining, citing the guide or the commit it
+  updates, so the channel announces and the guide stays the source
+- **other channel:** it is addressed to members about their work (coordination), asks for an outcome (request), offers a
+  fix (back-port), reports a defect (issue) or a release (release)
+- **missing part:** no guide or commit cited, the step not stated, or the post standing in for the guide rather than
+  announcing a change to it
